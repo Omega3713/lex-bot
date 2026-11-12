@@ -1,0 +1,76 @@
+{
+    "games":[
+        {
+        "id": 1,
+        "code": "GGACPR",
+        "name": "Guilty Gear XX Accent Core Plus R",
+        "characters": ["A.B.A", "Anji Mito", "Axl Low", "Baiken", "Bridget", "Chipp Zanuff", "Dizzy", "Eddie", "Faust", "I-No",
+                                "Jam Kuradoberi", "Johnny", "Justice", "Kliff Undersn", "Ky Kiske", "May", "Millia Rage", "Order-Sol", "Potemkin", "Robo-Ky",
+                                "Slayer", "Sol Badguy", "Testament", "Venom", "Zappa"],
+        "char_type": ["Normal","EX"],
+        "accent_colour": "",
+        "logo_url": "",
+        "wiki_url": []
+        },
+        {
+            "id": 2,
+            "code": "BBCF",
+            "name": "BlazBlue: CentralFiction",
+            "characters": [],
+            "char_type": [],
+            "accent_colour": "",
+            "logo_url": "",
+            "wiki_url": []
+        },
+        {
+            "id": 3,
+            "code": "GGST",
+            "name": "Guilty Gear -Strive-",
+            "characters": [],
+            "char_type": [],
+            "accent_colour": "",
+            "logo_url": "",
+            "wiki_url": []
+        },
+        {
+            "id": 4,
+            "code": "MBAACC",
+            "name": "Melty Blood Actress Again Current Code",
+            "characters": [],
+            "char_type": ["Cresent","Half","Full"],
+            "accent_colour": "",
+            "logo_url": "",
+            "wiki_url": []
+        },
+        {
+            "id": 5,
+            "code": "MBTL",
+            "name": "Melty Blood: Type Lumina",
+            "characters": [],
+            "char_type": [],
+            "accent_colour": "",
+            "logo_url": "",
+            "wiki_url": []
+        },
+        {
+            "id": 6,
+            "code": "SF6",
+            "name": "Street Fighter 6",
+            "characters": [],
+            "char_type": ["Classic","Modern"],
+            "accent_colour": "",
+            "logo_url": "",
+            "wiki_url": []
+        },
+        {
+            "id": 7,
+            "code": "SF3:3S",
+            "name": "Street Fighter III: 3rd Strike",
+            "characters": [],
+            "char_type": [],
+            "accent_colour": "",
+            "logo_url": "",
+            "wiki_url": []
+        }
+    ]
+}
