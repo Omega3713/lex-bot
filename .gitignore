@@ -2,3 +2,7 @@
 *.log
 /.vscode
 devnotes.txt
+__pycache__/
+*.pyc
+/cache
+/logs

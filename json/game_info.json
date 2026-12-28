@@ -1,0 +1,83 @@
+{
+    "games":[
+        {
+        "id": 1,
+        "code": "GGACR",
+        "name": "Guilty Gear XX Accent Core Plus R",
+        "characters": ["A.B.A", "Anji Mito", "Axl Low", "Baiken", "Bridget", "Chipp Zanuff", "Dizzy", "Eddie", "Faust", "I-No",
+                                "Jam Kuradoberi", "Johnny", "Justice", "Kliff Undersn", "Ky Kiske", "May", "Millia Rage", "Order-Sol", "Potemkin", "Robo-Ky",
+                                "Slayer", "Sol Badguy", "Testament", "Venom", "Zappa"],
+        "char_type": ["Normal","EX"],
+        "accent_colour": "",
+        "logo_url": "https://www.dustloop.com/wiki/images/a/a0/GGACR_Logo.png",
+        "wiki_url": ["https://www.dustloop.com","/w/GGACR"],
+        "parser": "dustloop_cargo"
+        },
+        {
+            "id": 2,
+            "code": "BBCF",
+            "name": "BlazBlue: Central Fiction",
+            "characters": ["Amane Nishiki", "Arakune", "Azrael", "Bang Shishigami", "Bullet", "Carl Clover", "Celica A. Mercury", "Es", "Hakumen", "Hazama", "Hibiki Kohaku", "Izanami", "Izayoi", "Jin Kisaragi", "Jubei", "Kagura Mutsuki", "Kokonoe", "Lambda-11", "Litchi Faye Ling", "Mai Natsume", "Makoto Nanaya", "Mu-12", "Naoto Kurogane", "Nine the Phantom", "Noel Vermillion", "Nu-13", "Platinum the Trinity", "Rachel Alucard", "Ragna the Bloodedge", "Relius Clover", "Susano'o", "Iron Tager", "Taokaka", "Yuuki Terumi", "Trinity Glassfille", "Tsubaki Yayoi", "Valkenhayn R. Hellsing"],
+            "char_type": ["Normal"],
+            "accent_colour": "",
+            "logo_url": "https://www.dustloop.com/wiki/images/5/5e/BBCF_Logo.png",
+            "wiki_url": ["https://www.dustloop.com","/w/BBCF"],
+            "parser": "dustloop_cargo"
+        },
+        {
+            "id": 3,
+            "code": "GGST",
+            "name": "Guilty Gear -Strive-",
+            "characters": ["A.B.A", "Anji Mito", "Asuka R", "Axl Low", "Baiken", "Bedman", "Bridget", "Chipp Zanuff", "Elphelt Valentine", "Faust", "Giovanna", "Goldlewis Dickinson", "Happy Chaos", "I-No", "Jack-O", "Jam Kuradoberi", "Johnny", "Ky Kiske", "Leo Whitefang", "Lucy", "May", "Millia Rage", "Nagoriyuki", "Potemkin", "Queen Dizzy", "Ramlethal Valentine", "Robo-Ky", "Sin Kiske", "Slayer", "Sol Badguy", "Testament", "Unika", "Venom", "Zato-1"],
+            "char_type": ["Normal"],
+            "accent_colour": "",
+            "logo_url": "https://www.dustloop.com/wiki/images/5/55/GGST_Logo.png",
+            "wiki_url": ["https://www.dustloop.com","/w/GGST"],
+            "parser": "dustloop_cargo"
+        },
+        {
+            "id": 4,
+            "code": "MBAACC",
+            "name": "Melty Blood Actress Again Current Code",
+            "characters": ["Aoko Aozaki", "Shiki Tohno", "Archetype: Earth", "Shiki Nanaya", "Kouma Kishima", "Miyako Arima", "Ciel", "Sion Eltnam Atlasia", "Riesbyfe Stridberg", "Sion TATARI", "Warachia", "Roa", "Hisui & Kohaku", "Akiha Tohno", "Arcueid Brunestud", "Powered Ciel", "Red Arcueid", "Akiha Vermilion", "Mech-Hisui", "Akiha Tohno (Seifuku)", "Satsuki Yumizuka", "Len", "Shiki Ryougi", "White Len", "Nero Chaos", "Neco-Arc Chaos", "Koha & Mech", "Hisui", "Neco-Arc", "Kohaku", "Neco & Mech"],
+            "char_type": ["Crescent Moon","Half Moon","Full Moon"],
+            "accent_colour": "",
+            "logo_url": "https://mizuumi.wiki/images/thumb/4/41/MBAACC_Logo.png/600px-MBAACC_Logo.png",
+            "wiki_url": ["https://mizuumi.wiki","/w/Melty_Blood/MBAACC"],
+            "parser": "mizuumi_mbaacc"
+        },
+        {
+            "id": 5,
+            "code": "MBTL",
+            "name": "Melty Blood: Type Lumina",
+            "characters": ["Shiki Tohno", "Arcueid Brunestud", "Akiha Tohno", "Ciel", "Hisui", "Kohaku", "Hisui & Kohaku", "Miyako Arima", "Kouma Kishima", "Noel", "Michael Roa Valdamjong", "Vlov Arkhangel", "Red Arcueid", "Saber", "Dead Apostle Noel", "Aoko Aozaki", "Powered Ciel", "Mario Gallo Bestino", "Neco-Arc", "Mash Kyrielight", "The Count of Monte Cristo", "Ushiwakamaru"],
+            "char_type": ["Normal"],
+            "accent_colour": "",
+            "logo_url": "https://mizuumi.wiki/images/thumb/7/7f/MBTL_Cover.png/300px-MBTL_Cover.png",
+            "wiki_url": ["https://mizuumi.wiki","/w/Melty_Blood/MBTL"],
+            "parser": "mizuumi_mbtl"
+        },
+        {
+            "id": 6,
+            "code": "SF6",
+            "name": "Street Fighter 6",
+            "characters": ["A.K.I.", "Akuma", "Alex", "Arjun", "Blanka", "C. Viper", "Cammy", "Chun-Li", "Dee Jay", "Dhalsim", "Ed", "E. Honda", "Elena", "Guile", "Ingrid", "Jamie", "JP", "Juri", "Ken", "Kimberly", "Lily", "Luke", "M. Bison", "Mai", "Manon", "Marisa", "Rashid", "Ryu", "Sagat", "Terry", "Yasmine", "Zangief"],
+            "char_type": ["Normal"],
+            "accent_colour": "",
+            "logo_url": "https://wiki.supercombo.gg/images/thumb/4/42/SF6_Logo.png/600px-SF6_Logo.png",
+            "wiki_url": ["https://wiki.supercombo.gg","/w/Street_Fighter_6"],
+            "parser": "fat_json"
+        },
+        {
+            "id": 7,
+            "code": "3S",
+            "name": "Street Fighter 3: 3rd Strike",
+            "characters": ["Akuma", "Alex", "Chun-Li", "Dudley", "Elena", "Hugo", "Ibuki", "Ken", "Makoto", "Necro", "Oro", "Q", "Remy", "Ryu", "Sean", "Twelve", "Urien", "Yang", "Yun", "Gill"],
+            "char_type": ["Normal"],
+            "accent_colour": "",
+            "logo_url": "https://wiki.supercombo.gg/images/a/a1/3rdstriketitle.png",
+            "wiki_url": ["https://wiki.supercombo.gg","/w/Street_Fighter_3:_3rd_Strike"],
+            "parser": "fat_json"
+        }
+    ]
+}
